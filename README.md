@@ -33,9 +33,18 @@ requirements.txt                  Python packages and versions
 
 ## Viewing the results
 
-Open the notebook on GitHub to read the analysis. The charts appear as images.
+Open the notebook on GitHub to read the analysis. The charts appear as images. GitHub does not run the network graphs inside a notebook, so those cells look empty there. Each graph is saved as an interactive page. Drag the nodes, zoom with the scroll wheel and hover over a node or line for details.
 
-The network graphs are saved in the `graphs` folder as HTML files. GitHub shows HTML files as code, so download the repository (Code, then Download ZIP) and open a file in your browser to drag, zoom and hover over the nodes.
+| Graph | What it shows | Notebook part |
+|---|---|---|
+| [First care graph](https://kduffuor.github.io/healthcare-graph-analysis/graphs/first_care_graph.html) | Four patients with their doctors and hospitals | Part 2 |
+| [Directed care graph](https://kduffuor.github.io/healthcare-graph-analysis/graphs/care_digraph.html) | The same patients, with arrows from patient to doctor to hospital | Part 2 |
+| [Hospital hub](https://kduffuor.github.io/healthcare-graph-analysis/graphs/hospital_hub.html) | 60 patients of the three busiest hospitals | Part 2 |
+| [Patient journey](https://kduffuor.github.io/healthcare-graph-analysis/graphs/patient_journey.html) | One patient's 43 visits, with their providers and hospitals | Part 3 |
+| [Community network](https://kduffuor.github.io/healthcare-graph-analysis/graphs/community_network.html) | Links between the 15 largest communities | Part 5 |
+| [Diagnosis and treatment network](https://kduffuor.github.io/healthcare-graph-analysis/graphs/pathway_network.html) | Diagnoses and the treatments given for them | Part 6 |
+
+The HTML files are also in the `graphs` folder if you prefer to download them.
 
 ## Running it yourself
 
